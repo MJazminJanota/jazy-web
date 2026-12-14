@@ -606,17 +606,8 @@ font-size: 9px;
   <div class="section-header">
     <h2 class="section-title section-title-center">PRÓXIMOS SHOWS</h2>
   </div>
-
   <div style="max-width:760px;margin:0 auto;text-align:center;">
-
-    <div>
-      <div style="font-size:12px;font-weight:700;letter-spacing:2px;margin-bottom:10px;">19 NOVIEMBRE 2026</div>
-      <h3 style="font-size:32px;line-height:1.1;margin:0 0 10px;font-weight:700;">FREEDONIA · BARCELONA</h3>
-      <p style="font-size:16px;margin:0 0 8px;">JAZY</p>
-      <p class="show-opening" style="font-size:13px;opacity:.55;margin:0 0 16px;">APERTURA: ISOVEL</p>
-      <a href="https://entradium.com/events/jazy-isovel" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#e21b23;color:#fff;padding:11px 22px;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:1px;">ENTRADAS ↗</a>
-    </div>
-
+    <p class="shows-coming-soon" style="font-size:20px;font-weight:700;letter-spacing:3px;">PRÓXIMAMENTE</p>
   </div>
 </section>
 
@@ -686,6 +677,7 @@ document.querySelectorAll(".language-switcher button").forEach(function(button) 
         musica: "MÚSICA",
         contacto: "CONTACTO",
         shows: "PRÓXIMOS SHOWS",
+        comingSoon: "PRÓXIMAMENTE",
         roles: ["Voz y guitarra eléctrica","Guitarra eléctrica","Bajo y coros","Guitarra eléctrica y coros","Batería"],
         contact: ["Email","Teléfono","Instagram"],
         date1: "27 SEPTIEMBRE 2026",
@@ -701,6 +693,7 @@ document.querySelectorAll(".language-switcher button").forEach(function(button) 
         musica: "MÚSICA",
         contacto: "CONTACTE",
         shows: "PROPERS CONCERTS",
+        comingSoon: "AVIAT",
         roles: ["Veu i guitarra elèctrica","Guitarra elèctrica","Baix i cors","Guitarra elèctrica i cors","Bateria"],
         contact: ["Email","Telèfon","Instagram"],
         date1: "27 SETEMBRE 2026",
@@ -716,6 +709,7 @@ document.querySelectorAll(".language-switcher button").forEach(function(button) 
         musica: "MUSIC",
         contacto: "CONTACT",
         shows: "UPCOMING SHOWS",
+        comingSoon: "COMING SOON",
         roles: ["Vocals & electric guitar","Electric guitar","Bass & backing vocals","Electric guitar & backing vocals","Drums"],
         contact: ["Email","Phone","Instagram"],
         date1: "27 SEPTEMBER 2026",
@@ -728,6 +722,8 @@ document.querySelectorAll(".language-switcher button").forEach(function(button) 
     };
 
     var t = data[lang];
+    var comingSoon = document.querySelector("#shows .shows-coming-soon");
+    if (comingSoon) comingSoon.textContent = t.comingSoon;
 
     nav[0].textContent = t.nav[0];
     nav[1].textContent = t.nav[1];
